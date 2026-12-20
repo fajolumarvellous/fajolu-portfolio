@@ -15,6 +15,28 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(fa
 
 
 
+// Light / dark theme toggle
+const themeBtn = document.querySelector(".theme-toggle");
+const themeMeta = document.querySelector('meta[name="theme-color"]');
+const systemLight = matchMedia("(prefers-color-scheme: light)");
+const applyTheme = (theme) => {
+  document.documentElement.dataset.theme = theme;
+  const next = theme === "light" ? "dark" : "light";
+  themeBtn.setAttribute("aria-label", `Switch to ${next} theme`);
+  if (themeMeta) themeMeta.setAttribute("content", theme === "light" ? "#f4f6fa" : "#0a0e15");
+};
+applyTheme(document.documentElement.dataset.theme === "light" ? "light" : "dark");
+themeBtn.addEventListener("click", () => {
+  const theme = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+  applyTheme(theme);
+  try { localStorage.setItem("theme", theme); } catch {}
+});
+systemLight.addEventListener("change", (e) => {
+  let saved = null;
+  try { saved = localStorage.getItem("theme"); } catch {}
+  if (!saved) applyTheme(e.matches ? "light" : "dark");
+});
+
 // Highlight the nav link for the section in view
 const links = [...nav.querySelectorAll('a[href^="#"]')];
 if ("IntersectionObserver" in window) {
