@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Fajolu Marvellous**, a Computer Science student and front-end developer based in Nigeria.
 
-🔗 **Live site:** https://fajolumarvellous.github.io/fajolu-portfolio/
+🔗 **Live site:** https://fajolu-portfolio.vercel.app
 
 ## About
 A responsive single-page portfolio showcasing my skills, projects and experience. Designed and built from scratch with HTML, CSS and vanilla JavaScript, with no frameworks or templates.
