@@ -1,53 +1,114 @@
-# Fajolu Marvellous | Portfolio
+# Fajolu Marvellous Adeola — Developer Portfolio
 
-Personal portfolio website of **Fajolu Marvellous**, a Computer Science student and front-end developer based in Nigeria.
+Welcome to my personal developer portfolio.
 
-🔗 **Live site:** https://fajolu-portfolio.vercel.app
+I'm **Fajolu Marvellous Adeola**, a Computer Science student and frontend developer interested in building functional, responsive and user-friendly digital experiences.
 
-## About
-A responsive single-page portfolio showcasing my skills, projects and experience. Designed and built from scratch with HTML, CSS and vanilla JavaScript, with no frameworks or templates.
+This portfolio showcases my background, technical skills, selected projects and my growth as a developer.
 
-## Features
-- Fully responsive on desktop, tablet and mobile
-- Mobile navigation menu
-- Scroll progress bar and scroll-reveal animations
-- Active navigation highlighting as you scroll
-- One-click "Copy email" button
-- Keyboard accessible, with reduced-motion support
+## 🌐 Live Portfolio
 
-## Built with
-- HTML5
-- CSS3 (custom properties, Grid and Flexbox)
-- JavaScript (vanilla)
-- Hosted on GitHub Pages
+[View My Portfolio](https://fajolu-portfolio.vercel.app)
 
-## Featured projects
-- **Opay clone**: front-end clone of the Opay website
-- **Bolt clone**: front-end clone of the Bolt landing page
-- **Marvin's Kitchen**: restaurant website
+## ✨ Features
 
-*The clones are for learning purposes only and are not affiliated with the brands.*
+- Modern, dark-themed interface.
+- Responsive layout for desktop, tablet and mobile devices.
+- Smooth animations and interactive elements.
+- Dedicated sections for About, Skills, Projects and Experience.
+- Featured project showcase with screenshots.
+- Direct links to project demonstrations and professional profiles.
+- Downloadable CV.
+- Vercel Web Analytics integration.
 
-## Experience
-**Front-end Developer (SIWES), Tech Brain** | Jun 2026 to Dec 2026
+## 🛠️ Technologies Used
 
-Built responsive web pages with HTML, CSS and JavaScript fundamentals.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Page structure and content |
+| CSS3 | Styling, layouts, responsiveness and animations |
+| JavaScript | Interactivity and dynamic behaviour |
+| Git & GitHub | Version control and source code management |
+| Vercel Analytics | Website traffic insights |
 
-## Run locally
-1. Clone the repo: `git clone https://github.com/fajolumarvellous/fajolu-portfolio.git`
-2. Open the folder in VS Code.
-3. Right-click `index.html` and choose **Open with Live Server**.
+## 🚀 Featured Projects
 
-## Project structure
-- `index.html`: page content
-- `Fajolu.css`: styles
-- `Fajolu.js`: interactions and animations
-- `images/`: logo, photo and project screenshots 
+### 1. OPTIC — Student Learning Platform
+**Status:** In Development
 
-## Contact
-- Email: fajolumarvellous@gmail.com
-- GitHub: https://github.com/fajolumarvellous
-- LinkedIn: https://linkedin.com/in/fajolu-marvellous-5611b4339
+A student-focused learning platform designed to bring study resources, academic planning, practice and AI assistance into one organized space.
+
+**Technologies:** Next.js, React, Supabase, PostgreSQL and Gemini API.
+
+### 2. Marvin's Kitchen
+**Status:** Live Demo
+
+A restaurant website concept featuring an interactive menu, cart experience, reservation interface and gallery.
+
+[View Live Demo](https://marvins-kitchen-lake.vercel.app/)
+
+### 3. OPay Interface Recreation
+A frontend practice project recreating elements of a digital payment platform interface.
+
+### 4. Bolt Interface Recreation
+A frontend practice project exploring the design and user interface of a ride-hailing platform.
+
+*These are independent practice projects and are not affiliated with the original companies.*
+
+## 📁 Project Structure
+
+```text
+fajolu-portfolio/
+│
+├── index.html
+├── Fajolu.css
+├── Fajolu.js
+│
+├── assets/
+│   ├── images/
+│   └── documents/
+│       └── Fajolu-Marvellous-CV.pdf
+│
+└── README.md
+```
+
+## 💻 Run Locally
+
+To explore or run this project on your computer:
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/fajolumarvellous/fajolu-portfolio.git
+```
+
+2. Open the project folder in VS Code.
+
+3. Open `index.html` using the Live Server extension.
+
+4. Your portfolio should open in your browser.
+
+## 🎯 Current Focus
+
+I'm continuously improving my frontend development skills, exploring modern technologies and building practical projects that solve real problems.
+
+My interests include:
+
+- Frontend Development
+- Software Engineering
+- Responsive Web Design
+- Artificial Intelligence
+- Building useful digital products
+
+## 📬 Connect With Me
+
+- **GitHub:** [@fajolumarvellous](https://github.com/fajolumarvellous)
+- **LinkedIn:** [Fajolu Marvellous Adeola](https://www.linkedin.com/in/fajolu-marvellous-5611b4339/)
+- **Portfolio:** [Visit Website](https://fajolumarvellous.github.io/fajolu-portfolio/)
+- **Email:** fajolumarvellous@gmail.com
 
 ---
-Designed and built by Fajolu Marvellous.
+
+⭐ Thanks for visiting my repository. Feel free to explore the code and follow my development journey.
+
+**Built with HTML, CSS and JavaScript by Fajolu Marvellous Adeola.**
